@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-thjms1960-60",
+  "source_url": "https://sarpur.is/is/collection/item/331642/",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Munsturblað",
+    "museum": "Þjóðminjasafn Íslands",
+    "museum_no": "B: 1960-60",
+    "people_on_record": "Katrín Jónsdóttir (23.5.1828 - 27.9.1889) Notandi / Gefandi: Magna Sæmundsdóttir (19.9.1911 - 13.11.2000)",
+    "material": "Skinn / Pappír",
+    "dimensions": "22 x 16 cm",
+    "keywords": "Munsturblað",
+    "n_images": "0",
+    "record_id": "331642"
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [
+    {
+      "citation_as_listed": "Handíðir horfinnar aldar. Sjónabók frá Skaftafelli Þjms. Þ. og Þ. Th. 116. Inngangur eftir Elsu E. Guðjónsson. Reykjavík, 1994",
+      "source_url": "https://sarpur.is/is/collection/item/331642/"
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "role": "Source record snapshot in Sjónabók",
+      "record_id": "331642",
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "8",
+    "id": "Þjms. 1960-60",
+    "who": "Katrín Jónsdóttir (1828–1889)",
+    "when_label": "no date on record",
+    "when_start": "",
+    "when_end": "",
+    "date_on_record": "FALSE",
+    "where": "Barð í Fljótum",
+    "place_type": "owned here",
+    "country": "Iceland",
+    "repository": "Þjóðminjasafn Íslands",
+    "confidence": "high for owner/place",
+    "source": "Þjóðminjasafn Íslands/Sarpur; archival authority record for Katrín Jónsdóttir"
+  },
+  "dataset_catalogue": {
+    "code": "Þjms. 1960-60",
+    "title": "Sjónabók · Þjms. 1960-60",
+    "author": "",
+    "place": "Barð í Fljótum",
+    "year": "no date on record",
+    "holder": "Þjóðminjasafn Íslands",
+    "accession": "Þjms. 1960-60",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://sarpur.is/is/collection/item/331642/",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "recorded"
+  }
+}
